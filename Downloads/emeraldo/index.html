@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Emeraldo Global Concept Ltd — Nigeria's trusted estate developer, construction company, and land sales experts operating across Benin City and Lagos.">
+  <meta name="keywords" content="estate developer Nigeria, land for sale Benin City, land for sale Lagos, real estate Nigeria, construction company Benin, Emeraldo Global Concept">
+  <meta property="og:title" content="Emeraldo Global Concept Ltd — Estate Developer & Construction">
+  <meta property="og:description" content="We buy, sell, and build across Nigeria's fastest-growing cities. Trusted by hundreds of landowners and investors.">
+  <meta property="og:image" content="images/estate-aerial.jpg">
+  <title>Emeraldo Global Concept Ltd | Estate Developer & Construction</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Hero background fallback with aerial imagery via CSS gradient simulation */
+    .hero__bg-fallback {
+      position: absolute;
+      inset: 0;
+      background: 
+        linear-gradient(135deg, #0D4A2E 0%, #1A7A4A 35%, #0D4A2E 70%, #060F09 100%);
+    }
+
+    /* Aerial grid pattern overlay to simulate city grid */
+    .hero__bg-pattern {
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* City silhouette aesthetic */
+    .hero__bg-city {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 45%;
+      background: url('images/estate-aerial.jpg') center/cover no-repeat;
+      opacity: 0.35;
+      mask-image: linear-gradient(to top, rgba(0,0,0,1) 30%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1) 30%, transparent 100%);
+    }
+
+    .hero__bg-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 60%;
+      background: url('images/estate-aerial.jpg') center top/cover no-repeat;
+      opacity: 0.22;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="has-hero">
+
+  <!-- NOTIFICATION BAR -->
+  <div class="notif-bar">
+    Now developing prime residential estates in Benin City and Lagos. 
+    <a href="pages/contact.html">Schedule a consultation today</a>
+    <button class="notif-bar__close" style="background:none;border:none;margin-left:1rem;cursor:pointer;font-size:1rem;color:var(--forest);font-weight:700;" aria-label="Close">&times;</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar hero-nav" id="navbar">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <img src="images/logo.png" alt="Emeraldo Global Concept Ltd Logo">
+          <div class="navbar__logo-text">
+            <span class="brand">EMERALDO</span>
+            <span class="tagline">Global Concept Ltd</span>
+          </div>
+        </a>
+
+        <div class="navbar__links">
+          <a href="index.html">Home</a>
+          <a href="pages/about.html">About</a>
+          <a href="pages/services.html">Services</a>
+          <a href="pages/projects.html">Projects</a>
+          <a href="pages/contact.html">Contact</a>
+        </div>
+
+        <div class="navbar__cta">
+          <a href="https://wa.me/2348071046754" target="_blank" rel="noopener" class="btn btn--outline" style="padding:0.6rem 1.25rem; font-size:0.82rem;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+          <a href="pages/contact.html" class="btn btn--gold" style="padding:0.6rem 1.25rem; font-size:0.82rem;">Get Started</a>
+        </div>
+
+        <div class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" aria-label="Close menu">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <a href="index.html">Home</a>
+    <a href="pages/about.html">About</a>
+    <a href="pages/services.html">Services</a>
+    <a href="pages/projects.html">Projects</a>
+    <a href="pages/contact.html">Contact</a>
+    <a href="https://wa.me/2348071046754" target="_blank" style="color:#25D366">WhatsApp Us</a>
+  </div>
+
+  <!-- ===========================
+       HERO SECTION
+  ============================ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__bg-fallback"></div>
+      <div class="hero__bg-pattern"></div>
+      <div class="hero__bg-top"></div>
+      <div class="hero__bg-city"></div>
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__text">
+            <div class="hero__label">
+              <div class="hero__label-dot"></div>
+              <span>Nigeria's Leading Estate Developer</span>
+            </div>
+            <h1 class="hero__heading">
+              Where Land Becomes<br>
+              <em>Legacy.</em>
+            </h1>
+            <p class="hero__subtext">
+              We buy, sell, build, and develop across Nigeria's most strategic corridors. 
+              From Benin City to Lagos — your property journey starts and finishes with us.
+            </p>
+            <div class="hero__actions">
+              <a href="pages/contact.html" class="btn btn--gold">
+                Speak to an Expert
+                <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+              </a>
+              <a href="pages/projects.html" class="btn btn--outline">
+                See Our Projects
+              </a>
+            </div>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <div class="hero__stat-number">500+</div>
+              <div class="hero__stat-label">Properties Sold</div>
+            </div>
+            <div class="hero__stat">
+              <div class="hero__stat-number">10+</div>
+              <div class="hero__stat-label">Years in Business</div>
+            </div>
+            <div class="hero__stat">
+              <div class="hero__stat-number">2</div>
+              <div class="hero__stat-label">Major States</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-bar__inner">
+        <div class="trust-bar__item">
+          <svg class="trust-bar__icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          Registered with CAC Nigeria
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <svg class="trust-bar__icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          Benin City and Lagos Operations
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <svg class="trust-bar__icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Flexible Payment Plans Available
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <svg class="trust-bar__icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          500+ Satisfied Property Owners
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <svg class="trust-bar__icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Expert Team of Professionals
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-content" aria-hidden="true">
+        <span>Estate Development</span><span class="sep">—</span>
+        <span>Land Sales</span><span class="sep">—</span>
+        <span>Construction Works</span><span class="sep">—</span>
+        <span>Property Consultancy</span><span class="sep">—</span>
+        <span>Benin City</span><span class="sep">—</span>
+        <span>Lagos State</span><span class="sep">—</span>
+        <span>Verified Titles</span><span class="sep">—</span>
+        <span>Trusted Since 2013</span><span class="sep">—</span>
+        <span>Estate Development</span><span class="sep">—</span>
+        <span>Land Sales</span><span class="sep">—</span>
+        <span>Construction Works</span><span class="sep">—</span>
+        <span>Property Consultancy</span><span class="sep">—</span>
+        <span>Benin City</span><span class="sep">—</span>
+        <span>Lagos State</span><span class="sep">—</span>
+        <span>Verified Titles</span><span class="sep">—</span>
+        <span>Trusted Since 2013</span><span class="sep">—</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>Estate Development</span><span class="sep">—</span>
+        <span>Land Sales</span><span class="sep">—</span>
+        <span>Construction Works</span><span class="sep">—</span>
+        <span>Property Consultancy</span><span class="sep">—</span>
+        <span>Benin City</span><span class="sep">—</span>
+        <span>Lagos State</span><span class="sep">—</span>
+        <span>Verified Titles</span><span class="sep">—</span>
+        <span>Trusted Since 2013</span><span class="sep">—</span>
+        <span>Estate Development</span><span class="sep">—</span>
+        <span>Land Sales</span><span class="sep">—</span>
+        <span>Construction Works</span><span class="sep">—</span>
+        <span>Property Consultancy</span><span class="sep">—</span>
+        <span>Benin City</span><span class="sep">—</span>
+        <span>Lagos State</span><span class="sep">—</span>
+        <span>Verified Titles</span><span class="sep">—</span>
+        <span>Trusted Since 2013</span><span class="sep">—</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===========================
+       SERVICES SECTION
+  ============================ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__header">
+        <div>
+          <span class="section-label fade-up">What We Do</span>
+          <h2 class="section-title fade-up fade-up-delay-1">Every Stage of Your<br><span>Property Journey</span></h2>
+        </div>
+        <p class="section-body fade-up fade-up-delay-2">
+          From acquiring land and constructing structures to strategic consulting — we are your end-to-end real estate partner across Nigeria's most valuable corridors.
+        </p>
+      </div>
+
+      <div class="services__grid fade-up fade-up-delay-2">
+        <div class="service-card">
+          <div class="service-card__icon-wrap">
+            <svg class="service-card__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          </div>
+          <h3 class="service-card__title">Land Sales</h3>
+          <p class="service-card__body">We offer verified, titled land parcels across Benin City and Lagos — with flexible payment plans tailored to every budget.</p>
+          <a href="pages/services.html" class="service-card__link">
+            Explore Available Plots
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon-wrap">
+            <svg class="service-card__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="service-card__title">Property Sales</h3>
+          <p class="service-card__body">From duplexes to commercial buildings — we help buyers find the right property and sellers achieve premium market value.</p>
+          <a href="pages/services.html" class="service-card__link">
+            Browse Properties
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon-wrap">
+            <svg class="service-card__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+          </div>
+          <h3 class="service-card__title">Construction Works</h3>
+          <p class="service-card__body">We deliver residential, commercial, and civil construction projects — from foundation to finishing, on time and within budget.</p>
+          <a href="pages/services.html" class="service-card__link">
+            Our Construction Capability
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon-wrap">
+            <svg class="service-card__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="service-card__title">Property Acquisition</h3>
+          <p class="service-card__body">Looking to sell your land or property quickly and at fair value? We purchase properties directly — no middlemen, no delays.</p>
+          <a href="pages/contact.html" class="service-card__link">
+            Get a Valuation
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon-wrap">
+            <svg class="service-card__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+          </div>
+          <h3 class="service-card__title">Real Estate Consultancy</h3>
+          <p class="service-card__body">Strategic property investment guidance, due diligence support, and market intelligence from Nigeria's most experienced advisors.</p>
+          <a href="pages/contact.html" class="service-card__link">
+            Book a Consultation
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon-wrap">
+            <svg class="service-card__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="service-card__title">Estate Development</h3>
+          <p class="service-card__body">We plan, develop, and deliver fully serviced residential estates — with roads, drainage, utilities, and secure perimeters.</p>
+          <a href="pages/projects.html" class="service-card__link">
+            View Active Estates
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       STATS BAR
+  ============================ -->
+  <div class="stats-section">
+    <div class="container">
+      <div class="stats-section__inner">
+        <div class="stat-item fade-up">
+          <div class="stat-item__num"><span data-target="500" data-suffix="+">500+</span></div>
+          <div class="stat-item__label">Properties Sold</div>
+        </div>
+        <div class="stat-item fade-up fade-up-delay-1">
+          <div class="stat-item__num"><span data-target="10" data-suffix="+">10+</span></div>
+          <div class="stat-item__label">Years of Excellence</div>
+        </div>
+        <div class="stat-item fade-up fade-up-delay-2">
+          <div class="stat-item__num"><span data-target="2" data-suffix="">2</span></div>
+          <div class="stat-item__label">Active States</div>
+        </div>
+        <div class="stat-item fade-up fade-up-delay-3">
+          <div class="stat-item__num"><span data-target="100" data-suffix="%">100%</span></div>
+          <div class="stat-item__label">Title Verified</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===========================
+       WHY US SECTION
+  ============================ -->
+  <section class="why-us">
+    <div class="container">
+      <div class="why-us__inner">
+        <div class="why-us__visual fade-up">
+          <img src="images/ceo-desk.jpg" alt="Emeraldo Global Concept office interior" class="why-us__image-main">
+          <img src="images/handshake.jpg" alt="Emeraldo team closing a deal" class="why-us__image-secondary">
+          <div class="why-us__badge">
+            <div class="why-us__badge-num">A+</div>
+            <div class="why-us__badge-text">Rated Service</div>
+          </div>
+        </div>
+        <div class="why-us__content fade-up fade-up-delay-2">
+          <span class="section-label">Why Clients Choose Us</span>
+          <h2 class="section-title">A Name Built on<br><span>Trust and Results</span></h2>
+          <p class="section-body">
+            In the Nigerian real estate market, trust is everything. At Emeraldo Global Concept, we have spent over a decade earning it — one transaction, one family, one community at a time.
+          </p>
+
+          <div class="why-us__points">
+            <div class="why-us__point">
+              <div class="why-us__point-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <div>
+                <div class="why-us__point-title">Verified, Titled Properties</div>
+                <div class="why-us__point-text">Every land and property we sell comes with proper documentation and clear title — protecting your investment fully.</div>
+              </div>
+            </div>
+            <div class="why-us__point">
+              <div class="why-us__point-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/></svg>
+              </div>
+              <div>
+                <div class="why-us__point-title">Flexible Payment Structures</div>
+                <div class="why-us__point-text">We work with your budget — offering installment plans that make property ownership accessible to everyone.</div>
+              </div>
+            </div>
+            <div class="why-us__point">
+              <div class="why-us__point-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div class="why-us__point-title">In-House Construction Team</div>
+                <div class="why-us__point-text">No need to source separate contractors. Our certified engineers and builders handle your project from groundbreaking to completion.</div>
+              </div>
+            </div>
+            <div class="why-us__point">
+              <div class="why-us__point-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+              </div>
+              <div>
+                <div class="why-us__point-title">Dedicated After-Sales Support</div>
+                <div class="why-us__point-text">Our relationship with clients does not end at the signing table. We remain available for every question, concern, and milestone that follows.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       LOCATIONS
+  ============================ -->
+  <section class="locations">
+    <div class="container">
+      <div class="locations__header fade-up">
+        <span class="section-label">Our Footprint</span>
+        <h2 class="section-title">Operating Where<br><span>Growth Happens</span></h2>
+        <p class="section-body">
+          We operate in Nigeria's most strategically positioned markets — connecting investors to land and property opportunities with strong appreciation potential.
+        </p>
+      </div>
+
+      <div class="locations__grid">
+        <div class="location-card fade-up fade-up-delay-1">
+          <img src="images/estate-aerial.jpg" alt="Benin City aerial view" class="location-card__image">
+          <div class="location-card__overlay"></div>
+          <div class="location-card__content">
+            <span class="location-card__tag">Head Office</span>
+            <h3 class="location-card__name">Benin City, Edo State</h3>
+            <p class="location-card__desc">98 Ihama Road — the heart of our operations. Benin City is one of South-South Nigeria's fastest-growing property markets, and we are at its center.</p>
+          </div>
+        </div>
+
+        <div class="location-card fade-up fade-up-delay-2" style="background:#0D4A2E">
+          <div class="location-card__overlay" style="background:linear-gradient(to top, rgba(5,25,15,0.9) 0%, rgba(5,25,15,0.5) 60%, rgba(5,25,15,0.2) 100%)"></div>
+          <img src="images/team-meeting.jpg" alt="Lagos operations" class="location-card__image" style="opacity:0.5">
+          <div class="location-card__content">
+            <span class="location-card__tag">Branch Office</span>
+            <h3 class="location-card__name">Lagos State</h3>
+            <p class="location-card__desc">Nigeria's commercial capital. Our Lagos office serves investors targeting one of Africa's most dynamic real estate markets — from Lekki to the outskirts.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       CEO / ABOUT SECTION
+  ============================ -->
+  <section class="about-ceo">
+    <div class="container">
+      <div class="about-ceo__inner">
+        <div class="about-ceo__image-wrap fade-up">
+          <img src="images/ceo.jpg" alt="Presley Okoh — CEO, Emeraldo Global Concept Ltd" class="about-ceo__img">
+          <div class="about-ceo__name-card">
+            <div class="about-ceo__name-card-logo">
+              <img src="images/logo.png" alt="Emeraldo Logo">
+            </div>
+            <div>
+              <div class="about-ceo__name">Presley Okoh</div>
+              <div class="about-ceo__role">Founder & Managing Director</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fade-up fade-up-delay-2">
+          <span class="section-label">Leadership</span>
+          <h2 class="section-title">Driven by a Vision to<br><span>Transform Real Estate</span></h2>
+          <p class="section-body">
+            Presley Okoh founded Emeraldo Global Concept with a single belief: that every Nigerian deserves access to secure, valuable land ownership — without uncertainty, legal risk, or unfair pricing.
+          </p>
+
+          <div class="about-ceo__quote">
+            <p>"We are not just selling land. We are helping families build generational wealth — one plot at a time."</p>
+          </div>
+
+          <p style="font-size:0.95rem; color:var(--mid-gray); line-height:1.8; margin-top:1.25rem;">
+            Under his leadership, Emeraldo has grown from a regional land dealer into a full-service real estate company with a track record of delivering on every commitment — from plot allocation to project completion.
+          </p>
+
+          <div class="about-ceo__credentials">
+            <div class="credential">
+              <div class="credential__num">500+</div>
+              <div class="credential__label">Clients Served</div>
+            </div>
+            <div class="credential">
+              <div class="credential__num">10+</div>
+              <div class="credential__label">Years Active</div>
+            </div>
+            <div class="credential">
+              <div class="credential__num">2</div>
+              <div class="credential__label">States of Operation</div>
+            </div>
+          </div>
+
+          <div style="margin-top:2rem">
+            <a href="pages/about.html" class="btn btn--outline-dark">
+              Full Company Story
+              <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       PROCESS SECTION
+  ============================ -->
+  <section class="process">
+    <div class="container">
+      <div class="process__header fade-up">
+        <span class="section-label">How It Works</span>
+        <h2 class="section-title">Your Journey to<br><span>Property Ownership</span></h2>
+        <p class="section-body">
+          We have simplified the property buying experience into four clear steps — designed to protect you, inform you, and deliver results you can see.
+        </p>
+      </div>
+
+      <div class="process__steps">
+        <div class="process-step fade-up fade-up-delay-1">
+          <div class="process-step__num">01</div>
+          <h4 class="process-step__title">Consultation</h4>
+          <p class="process-step__body">Speak with our team to identify your goals, budget, and preferred location. We listen before we recommend.</p>
+        </div>
+        <div class="process-step fade-up fade-up-delay-2">
+          <div class="process-step__num">02</div>
+          <h4 class="process-step__title">Site Inspection</h4>
+          <p class="process-step__body">We take you to the actual land or property. What you see is exactly what you get — no surprises.</p>
+        </div>
+        <div class="process-step fade-up fade-up-delay-3">
+          <div class="process-step__num">03</div>
+          <h4 class="process-step__title">Documentation</h4>
+          <p class="process-step__body">Our legal team handles all paperwork — titles, receipts, agreements — ensuring your ownership is fully protected.</p>
+        </div>
+        <div class="process-step fade-up fade-up-delay-4">
+          <div class="process-step__num">04</div>
+          <h4 class="process-step__title">Handover</h4>
+          <p class="process-step__body">Receive your allocation letter and documentation. Your land is now yours — build on it, invest in it, pass it on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       SOCIAL PROOF / GALLERY
+  ============================ -->
+  <section class="social-proof">
+    <div class="container">
+      <div class="social-proof__header fade-up">
+        <span class="section-label">Behind the Brand</span>
+        <h2 class="section-title">Real Work. Real People.<br>Real Results.</h2>
+        <p class="section-body">
+          These are not stock images or empty promises. Every photo here represents a deal closed, a team at work, and a client whose life was changed.
+        </p>
+      </div>
+
+      <div class="gallery-grid fade-up fade-up-delay-1">
+        <div class="gallery-item gallery-item--large">
+          <img src="images/team-signing.jpg" alt="Emeraldo team signing a contract with new ambassador" class="gallery-item__img">
+          <div class="gallery-item__caption">Official contract signing — expanding our network of ambassadors</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/team-meeting.jpg" alt="Emeraldo team strategy meeting" class="gallery-item__img">
+          <div class="gallery-item__caption">Weekly team briefings — aligned on delivery</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/handshake.jpg" alt="Successful property deal handshake" class="gallery-item__img">
+          <div class="gallery-item__caption">Every deal built on mutual trust</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/event-launch.jpg" alt="Emeraldo estate launch event" class="gallery-item__img">
+          <div class="gallery-item__caption">Grand estate launch — community investment in action</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/estate-aerial.jpg" alt="Emeraldo estate development aerial" class="gallery-item__img">
+          <div class="gallery-item__caption">Our estate developments — built to last generations</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       TESTIMONIALS
+  ============================ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonials__header fade-up">
+        <span class="section-label">Client Voices</span>
+        <h2 class="section-title">What Our Clients<br><span>Say About Us</span></h2>
+        <p class="section-body">Hundreds of families and investors have trusted us with their property decisions. Here is what some of them have to say.</p>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card fade-up fade-up-delay-1">
+          <div class="testimonial-card__stars">
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="testimonial-card__text">"I had tried to buy land twice before and both times I was defrauded. A colleague referred me to Emeraldo, and the experience was completely different. Everything was transparent, documented, and professional."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">CO</div>
+            <div>
+              <div class="testimonial-card__name">Chukwuemeka Okafor</div>
+              <div class="testimonial-card__location">Port Harcourt, Rivers State</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up fade-up-delay-2">
+          <div class="testimonial-card__stars">
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="testimonial-card__text">"The construction team was on site from day one and kept me updated throughout. My duplex was completed on schedule and the quality of work exceeded what I had paid for. I have recommended three people already."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">FI</div>
+            <div>
+              <div class="testimonial-card__name">Funmilayo Idowu</div>
+              <div class="testimonial-card__location">Lagos Island, Lagos</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up fade-up-delay-3">
+          <div class="testimonial-card__stars">
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="testimonial-card__star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="testimonial-card__text">"As a Diaspora investor, trusting a Nigerian company with my land investment felt like a big risk. Emeraldo made it seamless — video calls, regular updates, proper documentation sent directly to me. Exceptional."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AO</div>
+            <div>
+              <div class="testimonial-card__name">Adaeze Okonkwo</div>
+              <div class="testimonial-card__location">London, United Kingdom</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       CTA SECTION
+  ============================ -->
+  <section class="cta-section">
+    <div class="cta-section__bg"></div>
+    <div class="container">
+      <div class="cta-section__inner fade-up">
+        <span class="section-label" style="color:var(--lime);text-align:center;display:block">Take the Next Step</span>
+        <h2 class="cta-section__title">The Best Time to Invest<br>in Property Was Yesterday.<br><span>The Second Best Time is Now.</span></h2>
+        <p class="cta-section__body">
+          Nigerian property values continue to appreciate. Every day you wait is a day closer to a higher price. Let our experts help you secure the right investment today.
+        </p>
+        <div class="cta-section__actions">
+          <a href="pages/contact.html" class="btn btn--gold">
+            Book a Free Consultation
+            <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+          <a href="https://wa.me/2348071046754?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20properties%20available%20at%20Emeraldo%20Global%20Concept." target="_blank" rel="noopener" class="btn btn--outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       CONTACT SECTION
+  ============================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="fade-up">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-title">Let's Start Your<br><span>Property Journey</span></h2>
+          <p class="section-body">
+            Whether you are buying, selling, or building — our team is ready to guide you through every step. Reach us any way that suits you.
+          </p>
+
+          <div class="contact__info-items">
+            <div class="contact__info-item">
+              <div class="contact__info-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div class="contact__info-label">Head Office</div>
+                <div class="contact__info-value">98 Ihama Road, Benin City, Edo State, Nigeria</div>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div class="contact__info-label">Branch Office</div>
+                <div class="contact__info-value">Lagos State, Nigeria</div>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <div class="contact__info-label">Phone Lines</div>
+                <div class="contact__info-value">
+                  08071046754 (Marketing)<br>
+                  09014270604 (Customer Service)<br>
+                  09037145271 (Office)
+                </div>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <div class="contact__info-label">Email</div>
+                <div class="contact__info-value">info@EmeraldoGlobal.com</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form fade-up fade-up-delay-2">
+          <h3 class="form-title">Send Us a Message</h3>
+          <p class="form-subtitle">We respond to all enquiries within 24 hours on business days.</p>
+          <form action="#" method="POST" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="first_name">First Name</label>
+                <input type="text" id="first_name" name="first_name" placeholder="Emeka" required>
+              </div>
+              <div class="form-group">
+                <label for="last_name">Last Name</label>
+                <input type="text" id="last_name" name="last_name" placeholder="Okonkwo" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+234 800 000 0000">
+              </div>
+              <div class="form-group form-group--full">
+                <label for="interest">I am interested in</label>
+                <select id="interest" name="interest">
+                  <option value="">Select a service...</option>
+                  <option>Buying Land</option>
+                  <option>Buying a Property</option>
+                  <option>Selling Land or Property</option>
+                  <option>Construction Services</option>
+                  <option>Real Estate Consultancy</option>
+                  <option>Estate Development</option>
+                  <option>General Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group form-group--full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us what you have in mind..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary form-submit">
+              Send Enquiry
+              <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            </button>
+            <p class="form-disclaimer">Your information is kept strictly confidential and is never shared with third parties.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       FOOTER
+  ============================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand-logo">
+            <img src="images/logo.png" alt="Emeraldo Global Concept Ltd">
+            <div class="footer__brand-name">EMERALDO</div>
+          </div>
+          <p class="footer__brand-desc">
+            Nigeria's trusted estate developer and construction company. We buy, sell, develop, and build — across Benin City and Lagos, and beyond.
+          </p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/profile.php?id=61557767727905" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://wa.me/2348071046754" target="_blank" rel="noopener" class="footer__social-link" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h5 class="footer__col-title">Company</h5>
+          <div class="footer__col-links">
+            <a href="pages/about.html">About Us</a>
+            <a href="pages/projects.html">Our Projects</a>
+            <a href="pages/services.html">Services</a>
+            <a href="pages/contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h5 class="footer__col-title">Services</h5>
+          <div class="footer__col-links">
+            <a href="pages/services.html">Land Sales</a>
+            <a href="pages/services.html">Property Sales</a>
+            <a href="pages/services.html">Construction</a>
+            <a href="pages/services.html">Property Acquisition</a>
+            <a href="pages/services.html">Consultancy</a>
+          </div>
+        </div>
+
+        <div>
+          <h5 class="footer__col-title">Contact</h5>
+          <div class="footer__contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <span>98 Ihama Road, Benin City, Edo State</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <span>08071046754 / 09014270604</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <span>info@EmeraldoGlobal.com</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+            <span>www.EmeraldoGlobal.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; 2025 Emeraldo Global Concept Ltd. All Rights Reserved. RC: Registered with CAC Nigeria.
+        </p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <div class="whatsapp-float">
+    <div class="whatsapp-float__tooltip">Chat with us on WhatsApp</div>
+    <a href="https://wa.me/2348071046754?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20a%20property%20at%20Emeraldo%20Global%20Concept." 
+       target="_blank" 
+       rel="noopener"
+       class="whatsapp-float__btn"
+       aria-label="Contact us on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

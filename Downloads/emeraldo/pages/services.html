@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Emeraldo Global Concept services — Land Sales, Property Sales, Construction, Estate Development and Consultancy in Nigeria.">
+  <title>Services | Emeraldo Global Concept Ltd</title>
+  <link rel="icon" type="image/png" href="../images/logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .page-hero {
+      background: var(--forest);
+      padding: 10rem 0 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('../images/estate-aerial.jpg') center/cover;
+      opacity: 0.12;
+    }
+    .page-hero__inner { position: relative; z-index: 1; }
+    .page-hero__breadcrumb { font-size:0.8rem; color:rgba(255,255,255,0.5); margin-bottom:1rem; display:flex; gap:0.5rem; align-items:center; }
+    .page-hero__breadcrumb a { color:rgba(255,255,255,0.5); }
+    .page-hero h1 { font-family:var(--font-display); font-size:clamp(2.5rem,5vw,4rem); font-weight:800; color:var(--white); margin-bottom:1rem; }
+    .page-hero h1 span { color:var(--lime); }
+    .page-hero p { font-size:1.1rem; color:rgba(255,255,255,0.7); max-width:560px; }
+
+    .service-detail {
+      padding: 7rem 0;
+      border-bottom: 1px solid var(--light-gray);
+    }
+    .service-detail:nth-child(even) { background: var(--section-bg); }
+    .service-detail__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .service-detail:nth-child(even) .service-detail__inner { direction: rtl; }
+    .service-detail:nth-child(even) .service-detail__content { direction: ltr; }
+    .service-detail:nth-child(even) .service-detail__visual { direction: ltr; }
+    .service-detail__image {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+    }
+    .service-detail__icon-wrap {
+      width: 60px; height: 60px;
+      border-radius: 14px;
+      background: rgba(26,122,74,0.1);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+    .service-detail__icon { width:28px; height:28px; color:var(--emerald); }
+    .service-detail__features {
+      margin-top: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .service-detail__feature {
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      font-size: 0.9rem;
+      color: var(--charcoal);
+    }
+    .service-detail__feature svg { width:16px; height:16px; color:var(--emerald); flex-shrink:0; margin-top:3px; }
+    .service-detail__cta { margin-top: 2rem; }
+
+    @media (max-width: 768px) {
+      .service-detail__inner { grid-template-columns: 1fr; direction: ltr !important; }
+      .service-detail__image { height: 260px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="../index.html" class="navbar__logo">
+          <img src="../images/logo.png" alt="Emeraldo Global Concept Ltd Logo">
+          <div class="navbar__logo-text">
+            <span class="brand">EMERALDO</span>
+            <span class="tagline">Global Concept Ltd</span>
+          </div>
+        </a>
+        <div class="navbar__links">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html" style="color:var(--emerald)">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="navbar__cta">
+          <a href="https://wa.me/2348071046754" target="_blank" rel="noopener" class="btn btn--outline-dark" style="padding:0.6rem 1.25rem; font-size:0.82rem;">WhatsApp</a>
+          <a href="contact.html" class="btn btn--gold" style="padding:0.6rem 1.25rem; font-size:0.82rem;">Get Started</a>
+        </div>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <div class="page-hero__breadcrumb">
+          <a href="../index.html">Home</a><span>/</span>
+          <span style="color:rgba(255,255,255,0.9)">Services</span>
+        </div>
+        <h1>Full-Service Real Estate<br><span>From Land to Legacy</span></h1>
+        <p>One company. Every service your property journey demands — executed with precision and guaranteed results.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICE 1: Land Sales -->
+  <div class="service-detail">
+    <div class="container">
+      <div class="service-detail__inner">
+        <div class="service-detail__visual fade-up">
+          <img src="../images/estate-aerial.jpg" alt="Land available for sale" class="service-detail__image">
+        </div>
+        <div class="service-detail__content fade-up fade-up-delay-2">
+          <div class="service-detail__icon-wrap">
+            <svg class="service-detail__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          </div>
+          <span class="section-label">Service 01</span>
+          <h2 class="section-title">Land <span>Sales</span></h2>
+          <p class="section-body">We offer prime, title-verified land parcels across Benin City and Lagos — strategically located in areas with strong growth trajectories and infrastructure investment.</p>
+          <div class="service-detail__features">
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              All plots come with verified government documents and clear title
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Flexible installment payment plans available on all parcels
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Physical site visits and inspection arranged before purchase
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Full allocation documents and deed of assignment issued on completion
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Diaspora-friendly process — remote purchase with full documentation support
+            </div>
+          </div>
+          <div class="service-detail__cta">
+            <a href="contact.html" class="btn btn--primary">Enquire About Available Plots</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICE 2: Property Sales -->
+  <div class="service-detail">
+    <div class="container">
+      <div class="service-detail__inner">
+        <div class="service-detail__visual fade-up">
+          <img src="../images/ceo-desk.jpg" alt="Property sales team" class="service-detail__image">
+        </div>
+        <div class="service-detail__content fade-up fade-up-delay-2">
+          <div class="service-detail__icon-wrap">
+            <svg class="service-detail__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <span class="section-label">Service 02</span>
+          <h2 class="section-title">Property <span>Sales</span></h2>
+          <p class="section-body">From residential duplexes to commercial buildings — we connect buyers with the right property at fair market value, backed by thorough due diligence and documentation.</p>
+          <div class="service-detail__features">
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Residential: bungalows, duplexes, semi-detached, and apartment blocks
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Commercial: office spaces, shops, warehouses, and mixed-use developments
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Legal due diligence conducted on every property before listing
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Negotiation support and advisory provided to buyers
+            </div>
+          </div>
+          <div class="service-detail__cta">
+            <a href="contact.html" class="btn btn--primary">Find Your Property</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICE 3: Construction -->
+  <div class="service-detail">
+    <div class="container">
+      <div class="service-detail__inner">
+        <div class="service-detail__visual fade-up">
+          <img src="../images/team-signing.jpg" alt="Construction project" class="service-detail__image">
+        </div>
+        <div class="service-detail__content fade-up fade-up-delay-2">
+          <div class="service-detail__icon-wrap">
+            <svg class="service-detail__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+          </div>
+          <span class="section-label">Service 03</span>
+          <h2 class="section-title">Construction <span>Works</span></h2>
+          <p class="section-body">Our in-house construction team handles every phase of your build — from architectural design and foundation to roofing, finishing, and handover. No subcontracting. No compromises.</p>
+          <div class="service-detail__features">
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Residential buildings: bungalows, duplexes, multi-story homes
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Commercial and industrial construction projects
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Civil works: roads, drains, perimeter walls, and infrastructure
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Renovation and remodeling of existing structures
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Regular progress reports and site visits arranged for clients
+            </div>
+          </div>
+          <div class="service-detail__cta">
+            <a href="contact.html" class="btn btn--primary">Start Your Build</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICE 4: Property Acquisition -->
+  <div class="service-detail">
+    <div class="container">
+      <div class="service-detail__inner">
+        <div class="service-detail__visual fade-up">
+          <img src="../images/handshake.jpg" alt="Property acquisition handshake" class="service-detail__image">
+        </div>
+        <div class="service-detail__content fade-up fade-up-delay-2">
+          <div class="service-detail__icon-wrap">
+            <svg class="service-detail__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <span class="section-label">Service 04</span>
+          <h2 class="section-title">Property <span>Acquisition</span></h2>
+          <p class="section-body">Looking to sell your land or property? We purchase directly — at fair market value, with a quick and hassle-free process. No agents. No middlemen. No months of waiting.</p>
+          <div class="service-detail__features">
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Free property valuation with no obligation
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Direct purchase — no agent commission cuts for the seller
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Fast-tracked transactions — typically completed within days
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Full legal documentation handled by our in-house team
+            </div>
+          </div>
+          <div class="service-detail__cta">
+            <a href="contact.html" class="btn btn--primary">Request a Valuation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICE 5: Consultancy -->
+  <div class="service-detail">
+    <div class="container">
+      <div class="service-detail__inner">
+        <div class="service-detail__visual fade-up">
+          <img src="../images/team-meeting.jpg" alt="Real estate consultancy" class="service-detail__image">
+        </div>
+        <div class="service-detail__content fade-up fade-up-delay-2">
+          <div class="service-detail__icon-wrap">
+            <svg class="service-detail__icon" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+          </div>
+          <span class="section-label">Service 05</span>
+          <h2 class="section-title">Real Estate <span>Consultancy</span></h2>
+          <p class="section-body">Smart property investment starts with expert advice. Our consultancy service provides independent, data-informed guidance to help you make decisions that protect and grow your wealth.</p>
+          <div class="service-detail__features">
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Investment strategy and portfolio advisory for individuals and corporations
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Property due diligence and risk assessment
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Market intelligence reports for Benin City and Lagos corridors
+            </div>
+            <div class="service-detail__feature">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Diaspora investment advisory — managing your Nigerian assets remotely
+            </div>
+          </div>
+          <div class="service-detail__cta">
+            <a href="contact.html" class="btn btn--primary">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-section__bg"></div>
+    <div class="container">
+      <div class="cta-section__inner fade-up">
+        <span class="section-label" style="color:var(--lime);text-align:center;display:block">We Are Ready When You Are</span>
+        <h2 class="cta-section__title">Every Service. One Team.<br><span>Guaranteed Results.</span></h2>
+        <p class="cta-section__body">Contact us today and one of our specialists will reach out within 24 hours to discuss your specific needs and how we can help.</p>
+        <div class="cta-section__actions">
+          <a href="contact.html" class="btn btn--gold">Contact Us Today</a>
+          <a href="https://wa.me/2348071046754" target="_blank" rel="noopener" class="btn btn--outline">WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:1px solid rgba(255,255,255,0.07); padding-top:2rem; margin-top:2rem">
+        <p class="footer__copyright">&copy; 2025 Emeraldo Global Concept Ltd. All Rights Reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-float">
+    <div class="whatsapp-float__tooltip">Chat with us</div>
+    <a href="https://wa.me/2348071046754" target="_blank" rel="noopener" class="whatsapp-float__btn">
+      <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

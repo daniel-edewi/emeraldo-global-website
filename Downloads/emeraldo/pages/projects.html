@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Emeraldo Global Concept projects — Completed and ongoing estate developments, construction projects, and land developments in Nigeria.">
+  <title>Projects | Emeraldo Global Concept Ltd</title>
+  <link rel="icon" type="image/png" href="../images/logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .page-hero { background:var(--forest); padding:10rem 0 5rem; position:relative; overflow:hidden; }
+    .page-hero::before { content:''; position:absolute; inset:0; background:url('../images/estate-aerial.jpg') center/cover; opacity:0.15; }
+    .page-hero__inner { position:relative; z-index:1; }
+    .page-hero__breadcrumb { font-size:0.8rem; color:rgba(255,255,255,0.5); margin-bottom:1rem; display:flex; gap:0.5rem; align-items:center; }
+    .page-hero__breadcrumb a { color:rgba(255,255,255,0.5); }
+    .page-hero h1 { font-family:var(--font-display); font-size:clamp(2.5rem,5vw,4rem); font-weight:800; color:var(--white); margin-bottom:1rem; }
+    .page-hero h1 span { color:var(--lime); }
+    .page-hero p { font-size:1.1rem; color:rgba(255,255,255,0.7); max-width:560px; }
+
+    .projects-filter { background:var(--section-bg); padding:3rem 0; border-bottom:1px solid var(--light-gray); }
+    .filter-btns { display:flex; gap:0.75rem; flex-wrap:wrap; }
+    .filter-btn {
+      padding: 0.55rem 1.25rem;
+      border-radius: 100px;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1.5px solid var(--light-gray);
+      background: var(--white);
+      color: var(--mid-gray);
+      transition: var(--transition);
+    }
+    .filter-btn.active, .filter-btn:hover { background:var(--emerald); color:var(--white); border-color:var(--emerald); }
+
+    .projects-grid-section { background:var(--white); padding:5rem 0; }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+    .project-card:hover { transform:translateY(-6px); box-shadow:var(--shadow-lg); }
+    .project-card__image { width:100%; height:220px; object-fit:cover; transition:transform 0.5s ease; }
+    .project-card:hover .project-card__image { transform:scale(1.04); }
+    .project-card__image-wrap { overflow:hidden; position:relative; }
+    .project-card__badge {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 100px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .badge--completed { background:var(--lime); color:var(--forest); }
+    .badge--ongoing { background:var(--gold); color:var(--forest); }
+    .badge--upcoming { background:rgba(255,255,255,0.9); color:var(--charcoal); }
+    .project-card__body { padding:1.5rem; }
+    .project-card__location {
+      font-size:0.78rem; font-weight:600; color:var(--emerald);
+      text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem;
+      display:flex; align-items:center; gap:0.3rem;
+    }
+    .project-card__location svg { width:14px; height:14px; }
+    .project-card__title { font-family:var(--font-display); font-size:1.1rem; font-weight:700; color:var(--dark); margin-bottom:0.5rem; }
+    .project-card__desc { font-size:0.875rem; color:var(--mid-gray); line-height:1.65; margin-bottom:1.25rem; }
+    .project-card__meta { display:flex; gap:1.5rem; padding-top:1rem; border-top:1px solid var(--light-gray); }
+    .project-card__meta-item { text-align:center; }
+    .project-card__meta-num { font-family:var(--font-display); font-size:1.1rem; font-weight:700; color:var(--emerald); }
+    .project-card__meta-label { font-size:0.72rem; color:var(--mid-gray); text-transform:uppercase; letter-spacing:0.08em; }
+
+    .featured-project {
+      background: var(--section-bg);
+      padding: 6rem 0;
+    }
+    .featured-project__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .featured-project__image { width:100%; height:460px; object-fit:cover; border-radius:var(--radius-lg); }
+    .featured-stats { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:2rem 0; }
+    .featured-stat { background:var(--white); padding:1.25rem; border-radius:var(--radius-lg); text-align:center; }
+    .featured-stat__num { font-family:var(--font-display); font-size:1.5rem; font-weight:800; color:var(--emerald); }
+    .featured-stat__label { font-size:0.78rem; color:var(--mid-gray); margin-top:0.2rem; }
+
+    @media (max-width:768px) {
+      .projects-grid { grid-template-columns:1fr; }
+      .featured-project__inner { grid-template-columns:1fr; }
+    }
+    @media (max-width:1024px) {
+      .projects-grid { grid-template-columns:repeat(2,1fr); }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="../index.html" class="navbar__logo">
+          <img src="../images/logo.png" alt="Emeraldo Global Concept Ltd Logo">
+          <div class="navbar__logo-text">
+            <span class="brand">EMERALDO</span>
+            <span class="tagline">Global Concept Ltd</span>
+          </div>
+        </a>
+        <div class="navbar__links">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html" style="color:var(--emerald)">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="navbar__cta">
+          <a href="https://wa.me/2348071046754" target="_blank" rel="noopener" class="btn btn--outline-dark" style="padding:0.6rem 1.25rem; font-size:0.82rem;">WhatsApp</a>
+          <a href="contact.html" class="btn btn--gold" style="padding:0.6rem 1.25rem; font-size:0.82rem;">Get Started</a>
+        </div>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <div class="page-hero__breadcrumb">
+          <a href="../index.html">Home</a><span>/</span>
+          <span style="color:rgba(255,255,255,0.9)">Projects</span>
+        </div>
+        <h1>Where Vision<br>Becomes <span>Structure.</span></h1>
+        <p>A growing portfolio of completed and active developments across Nigeria's most strategically positioned growth markets.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED PROJECT -->
+  <section class="featured-project">
+    <div class="container">
+      <div class="featured-project__inner">
+        <div class="fade-up">
+          <img src="../images/estate-aerial.jpg" alt="Emeraldo Estate Development aerial view" class="featured-project__image">
+        </div>
+        <div class="fade-up fade-up-delay-2">
+          <span class="section-label">Featured Development</span>
+          <span style="display:inline-block; background:var(--lime); color:var(--forest); font-size:0.7rem; font-weight:700; padding:0.3rem 0.75rem; border-radius:100px; margin-bottom:1rem; text-transform:uppercase; letter-spacing:0.08em;">Active</span>
+          <h2 class="section-title">Emeraldo<br><span>Residential Estate</span></h2>
+          <p class="section-body">
+            Our flagship residential development — a fully serviced gated estate featuring modern infrastructure, security, and community amenities, located within one of Benin City's fastest-growing corridors.
+          </p>
+          <div class="featured-stats">
+            <div class="featured-stat"><div class="featured-stat__num">60+</div><div class="featured-stat__label">Residential Plots</div></div>
+            <div class="featured-stat"><div class="featured-stat__num">100%</div><div class="featured-stat__label">Title Verified</div></div>
+            <div class="featured-stat"><div class="featured-stat__num">Paved</div><div class="featured-stat__label">Internal Roads</div></div>
+            <div class="featured-stat"><div class="featured-stat__num">Gated</div><div class="featured-stat__label">Security</div></div>
+          </div>
+          <a href="contact.html" class="btn btn--primary">
+            Enquire About This Estate
+            <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS FILTER -->
+  <div class="projects-filter">
+    <div class="container">
+      <div class="filter-btns">
+        <button class="filter-btn active">All Projects</button>
+        <button class="filter-btn">Estate Development</button>
+        <button class="filter-btn">Construction</button>
+        <button class="filter-btn">Land Sales</button>
+        <button class="filter-btn">Benin City</button>
+        <button class="filter-btn">Lagos</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <section class="projects-grid-section">
+    <div class="container">
+      <div class="projects-grid">
+
+        <div class="project-card fade-up">
+          <div class="project-card__image-wrap">
+            <img src="../images/estate-aerial.jpg" alt="Emeraldo Gardens Estate" class="project-card__image">
+            <span class="project-card__badge badge--ongoing">Active</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__location">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Benin City, Edo State
+            </div>
+            <h3 class="project-card__title">Emeraldo Gardens Estate</h3>
+            <p class="project-card__desc">A premium gated residential estate with paved roads, drainage, perimeter fence, and 24-hour security. Fully allocated on phase 1.</p>
+            <div class="project-card__meta">
+              <div class="project-card__meta-item"><div class="project-card__meta-num">60+</div><div class="project-card__meta-label">Total Plots</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">Residential</div><div class="project-card__meta-label">Type</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">2024</div><div class="project-card__meta-label">Year</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up fade-up-delay-1">
+          <div class="project-card__image-wrap">
+            <img src="../images/team-meeting.jpg" alt="Commercial construction project" class="project-card__image">
+            <span class="project-card__badge badge--completed">Completed</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__location">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Benin City, Edo State
+            </div>
+            <h3 class="project-card__title">5-Bedroom Duplex Construction</h3>
+            <p class="project-card__desc">A full build-out of a luxury 5-bedroom detached duplex — from foundation to furnishing — delivered on schedule for a private client.</p>
+            <div class="project-card__meta">
+              <div class="project-card__meta-item"><div class="project-card__meta-num">5 Bed</div><div class="project-card__meta-label">Configuration</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">Private</div><div class="project-card__meta-label">Client</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">2023</div><div class="project-card__meta-label">Completed</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up fade-up-delay-2">
+          <div class="project-card__image-wrap">
+            <img src="../images/event-launch.jpg" alt="Estate launch event" class="project-card__image">
+            <span class="project-card__badge badge--ongoing">Active</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__location">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Lagos State
+            </div>
+            <h3 class="project-card__title">Lagos Land Portfolio — Phase 1</h3>
+            <p class="project-card__desc">Strategically located land parcels in rapidly developing areas of Lagos — ideal for short-to-medium term capital appreciation.</p>
+            <div class="project-card__meta">
+              <div class="project-card__meta-item"><div class="project-card__meta-num">20+</div><div class="project-card__meta-label">Plots Available</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">Land</div><div class="project-card__meta-label">Type</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">2025</div><div class="project-card__meta-label">Active</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up">
+          <div class="project-card__image-wrap">
+            <img src="../images/handshake.jpg" alt="Commercial building" class="project-card__image">
+            <span class="project-card__badge badge--completed">Completed</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__location">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Benin City, Edo State
+            </div>
+            <h3 class="project-card__title">Office Complex Construction</h3>
+            <p class="project-card__desc">Design and construction of a two-story commercial office building for a corporate client — completed to international finishing standards.</p>
+            <div class="project-card__meta">
+              <div class="project-card__meta-item"><div class="project-card__meta-num">2 Floors</div><div class="project-card__meta-label">Structure</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">Commercial</div><div class="project-card__meta-label">Type</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">2022</div><div class="project-card__meta-label">Completed</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up fade-up-delay-1">
+          <div class="project-card__image-wrap">
+            <img src="../images/team-signing.jpg" alt="Ambassador agreement signing" class="project-card__image">
+            <span class="project-card__badge badge--upcoming">Upcoming</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__location">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Lagos State
+            </div>
+            <h3 class="project-card__title">Emeraldo Court — Lagos Phase 2</h3>
+            <p class="project-card__desc">Our next landmark estate development, currently in the planning and pre-launch phase. Early allocations at foundation pricing are now open.</p>
+            <div class="project-card__meta">
+              <div class="project-card__meta-item"><div class="project-card__meta-num">100+</div><div class="project-card__meta-label">Planned Plots</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">Mixed</div><div class="project-card__meta-label">Use</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">2026</div><div class="project-card__meta-label">Launch</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up fade-up-delay-2">
+          <div class="project-card__image-wrap">
+            <img src="../images/ceo-desk.jpg" alt="Office development" class="project-card__image">
+            <span class="project-card__badge badge--completed">Completed</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__location">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Benin City, Edo State
+            </div>
+            <h3 class="project-card__title">Emeraldo Head Office — 98 Ihama</h3>
+            <p class="project-card__desc">Our flagship corporate office — designed, built, and finished entirely by our in-house construction team as a demonstration of our build quality standards.</p>
+            <div class="project-card__meta">
+              <div class="project-card__meta-item"><div class="project-card__meta-num">4 Floors</div><div class="project-card__meta-label">Structure</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">Flagship</div><div class="project-card__meta-label">Type</div></div>
+              <div class="project-card__meta-item"><div class="project-card__meta-num">2023</div><div class="project-card__meta-label">Completed</div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-section__bg"></div>
+    <div class="container">
+      <div class="cta-section__inner fade-up">
+        <span class="section-label" style="color:var(--lime);text-align:center;display:block">Secure Your Allocation</span>
+        <h2 class="cta-section__title">The Next Great Project<br>Has <span>Limited Availability.</span></h2>
+        <p class="cta-section__body">Early investors always get the best pricing. Speak to our team today and secure your allocation in our active and upcoming developments before prices increase.</p>
+        <div class="cta-section__actions">
+          <a href="contact.html" class="btn btn--gold">Reserve Your Plot</a>
+          <a href="https://wa.me/2348071046754?text=I%20am%20interested%20in%20your%20current%20projects.%20Please%20share%20more%20details." target="_blank" rel="noopener" class="btn btn--outline">WhatsApp for Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:1px solid rgba(255,255,255,0.07); padding-top:2rem; margin-top:2rem">
+        <p class="footer__copyright">&copy; 2025 Emeraldo Global Concept Ltd. All Rights Reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-float">
+    <div class="whatsapp-float__tooltip">Chat with us</div>
+    <a href="https://wa.me/2348071046754" target="_blank" rel="noopener" class="whatsapp-float__btn">
+      <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+  </div>
+
+  <script>
+    // Filter button interaction
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
